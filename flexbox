@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+    <style>
+        body{
+            background-color: lightblue;
+        }
+        .container{
+            display: flex;
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+        }
+        .box1{
+            background-color: hotpink;
+            color: white;
+            padding: 40px;
+            margin: 20px;
+
+        }
+        .box2{
+            background-color: red;
+            color: white;
+            padding: 20px;
+            margin: 40px;
+        }
+        .box3{
+            background-color: blue;
+            color: white;
+            margin: 20px;
+            padding: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">hello</div>
+        <div class="box2">kani</div>
+        <div class="box3">logi </div>
+    </div>
+    
+</body>
+</html>
